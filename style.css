@@ -1,0 +1,45 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+}
+body{
+    font-family: Roboto;
+}
+
+header{
+    background-color: #1f2937;
+    padding: 20px 150px;
+}
+
+.hero-main-text{
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-secondary-text, .header-link-text{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.hero-logo-text{
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+header div a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.hero-button{
+    background-color: #3882f6;
+    color: #f9faf8;
+    padding: 8px 25px;
+    border: none;
+    font-weight: bold;
+    border-radius: 10px;
+}
