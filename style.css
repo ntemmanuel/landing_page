@@ -9,7 +9,6 @@ body {
 header {
   background-color: #1f2937;
   padding: 1em 15%;
-  background-color: #1f2937;
 }
 nav {
   display: flex;
@@ -68,11 +67,15 @@ h2 {
 }
 
 .box {
-  width: 140px;
-  height: 120px;
+  width: 150px;
+  height: 125px;
   border: 3px solid #3882f6;
   border-radius: 10px;
   margin: 0 2em;
+}
+.box-container div p span {
+  /* color: #3882f6; */
+  padding-left: 40px;
 }
 
 .information-container {
@@ -115,21 +118,27 @@ h2 {
   font-size: 36px;
   color: #1f2937;
   font-weight: 300;
-  padding: 0 10%;
+  padding: 0 16%;
 }
 .thor-quote {
+  font-size: 24px;
   font-weight: bold;
   padding: 0 30%;
+  margin-left: 19%;
+  margin-top: -32px;
 }
 .call-to-action {
   background-color: white;
-  display: flex;
+  /* display: flex;
+  flex-direction: row; */
 }
 .call-to-action div {
-  margin: 5% 40%;
-  width: 400px;
+  margin: 5% 20%;
+  padding: 3% 6%;
+  width: 800px;
   height: 100px;
   background-color: #3882f6;
+  border-radius: 5px;
 }
 
 .call-to-action div h4 {
@@ -143,21 +152,33 @@ h2 {
 .call-to-action div button {
   background-color: #3882f6;
   color: #f9faf8;
-  padding: 8px 25px;
+  padding: 4px 20px;
   border: 2px solid #f9faf8;
   font-weight: bold;
   border-radius: 10px;
-  margin-top: 1.2em;
+  margin-left: 85%;
+  margin-bottom: -90px;
 }
 
-footer{
-    background-color: #1f2937;
-    
-    display: flex;
-    justify-content: center;
-    align-items: center;
+footer {
+  background-color: #1f2937;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
- footer p{
-    margin: 2%;
-    color: #f9faf8;
- }
+footer p {
+  margin: 2%;
+  color: #f9faf8;
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  header {
+    background-color: #1f2937;
+    /* padding: 1em 15%; */
+    width: 100%;
+    height: 100vh;
+  }
+  img{
+    display: none;
+  }
+}
